@@ -1,0 +1,145 @@
+week,supplier_id,supplier,part_number,component,criticality,demand_units,capacity_units
+2027-01-04,SUP-01,Aster Components,EC-1001,Power MOSFET,High,11216,11172
+2027-01-04,SUP-01,Aster Components,EC-1002,Gate driver IC,High,7292,9637
+2027-01-04,SUP-02,Boreal Circuits,EC-1003,Microcontroller,High,9003,9298
+2027-01-04,SUP-02,Boreal Circuits,EC-1004,Voltage regulator,Standard,7077,8777
+2027-01-04,SUP-03,Cedar Passives,EC-1005,Ceramic capacitor,Standard,25035,32555
+2027-01-04,SUP-03,Cedar Passives,EC-1006,Power inductor,High,7902,10303
+2027-01-04,SUP-04,Dune Sensors,EC-1007,Current sensor,High,9225,9230
+2027-01-04,SUP-04,Dune Sensors,EC-1008,Temperature sensor,Standard,5517,7019
+2027-01-04,SUP-05,Ember Interconnect,EC-1009,Board connector,Standard,14244,18297
+2027-01-04,SUP-05,Ember Interconnect,EC-1010,Terminal assembly,Standard,12715,14653
+2027-01-04,SUP-06,Fjord Power,EC-1011,IGBT module,High,7319,7690
+2027-01-04,SUP-06,Fjord Power,EC-1012,DC link capacitor,High,5475,6855
+2027-01-11,SUP-01,Aster Components,EC-1001,Power MOSFET,High,12476,11387
+2027-01-11,SUP-01,Aster Components,EC-1002,Gate driver IC,High,7795,9563
+2027-01-11,SUP-02,Boreal Circuits,EC-1003,Microcontroller,High,9855,9257
+2027-01-11,SUP-02,Boreal Circuits,EC-1004,Voltage regulator,Standard,7629,9124
+2027-01-11,SUP-03,Cedar Passives,EC-1005,Ceramic capacitor,Standard,27415,34451
+2027-01-11,SUP-03,Cedar Passives,EC-1006,Power inductor,High,8687,10332
+2027-01-11,SUP-04,Dune Sensors,EC-1007,Current sensor,High,10678,9467
+2027-01-11,SUP-04,Dune Sensors,EC-1008,Temperature sensor,Standard,6087,7032
+2027-01-11,SUP-05,Ember Interconnect,EC-1009,Board connector,Standard,16069,17704
+2027-01-11,SUP-05,Ember Interconnect,EC-1010,Terminal assembly,Standard,13171,14909
+2027-01-11,SUP-06,Fjord Power,EC-1011,IGBT module,High,7491,7478
+2027-01-11,SUP-06,Fjord Power,EC-1012,DC link capacitor,High,5826,6907
+2027-01-18,SUP-01,Aster Components,EC-1001,Power MOSFET,High,12644,11407
+2027-01-18,SUP-01,Aster Components,EC-1002,Gate driver IC,High,8287,9629
+2027-01-18,SUP-02,Boreal Circuits,EC-1003,Microcontroller,High,9778,9441
+2027-01-18,SUP-02,Boreal Circuits,EC-1004,Voltage regulator,Standard,7830,9059
+2027-01-18,SUP-03,Cedar Passives,EC-1005,Ceramic capacitor,Standard,27661,33961
+2027-01-18,SUP-03,Cedar Passives,EC-1006,Power inductor,High,8871,10226
+2027-01-18,SUP-04,Dune Sensors,EC-1007,Current sensor,High,11235,9479
+2027-01-18,SUP-04,Dune Sensors,EC-1008,Temperature sensor,Standard,6176,7078
+2027-01-18,SUP-05,Ember Interconnect,EC-1009,Board connector,Standard,16881,18501
+2027-01-18,SUP-05,Ember Interconnect,EC-1010,Terminal assembly,Standard,13689,14676
+2027-01-18,SUP-06,Fjord Power,EC-1011,IGBT module,High,7937,7494
+2027-01-18,SUP-06,Fjord Power,EC-1012,DC link capacitor,High,6109,7186
+2027-01-25,SUP-01,Aster Components,EC-1001,Power MOSFET,High,13735,11372
+2027-01-25,SUP-01,Aster Components,EC-1002,Gate driver IC,High,9038,9739
+2027-01-25,SUP-02,Boreal Circuits,EC-1003,Microcontroller,High,10974,9177
+2027-01-25,SUP-02,Boreal Circuits,EC-1004,Voltage regulator,Standard,8094,8863
+2027-01-25,SUP-03,Cedar Passives,EC-1005,Ceramic capacitor,Standard,30433,33023
+2027-01-25,SUP-03,Cedar Passives,EC-1006,Power inductor,High,9784,10546
+2027-01-25,SUP-04,Dune Sensors,EC-1007,Current sensor,High,11433,9242
+2027-01-25,SUP-04,Dune Sensors,EC-1008,Temperature sensor,Standard,6815,7004
+2027-01-25,SUP-05,Ember Interconnect,EC-1009,Board connector,Standard,16942,17705
+2027-01-25,SUP-05,Ember Interconnect,EC-1010,Terminal assembly,Standard,14450,15215
+2027-01-25,SUP-06,Fjord Power,EC-1011,IGBT module,High,8789,7565
+2027-01-25,SUP-06,Fjord Power,EC-1012,DC link capacitor,High,6434,6950
+2027-02-01,SUP-01,Aster Components,EC-1001,Power MOSFET,High,14477,11520
+2027-02-01,SUP-01,Aster Components,EC-1002,Gate driver IC,High,9673,10012
+2027-02-01,SUP-02,Boreal Circuits,EC-1003,Microcontroller,High,10659,7830
+2027-02-01,SUP-02,Boreal Circuits,EC-1004,Voltage regulator,Standard,8739,7577
+2027-02-01,SUP-03,Cedar Passives,EC-1005,Ceramic capacitor,Standard,31034,33783
+2027-02-01,SUP-03,Cedar Passives,EC-1006,Power inductor,High,9833,10260
+2027-02-01,SUP-04,Dune Sensors,EC-1007,Current sensor,High,11991,9656
+2027-02-01,SUP-04,Dune Sensors,EC-1008,Temperature sensor,Standard,7050,6901
+2027-02-01,SUP-05,Ember Interconnect,EC-1009,Board connector,Standard,18291,17849
+2027-02-01,SUP-05,Ember Interconnect,EC-1010,Terminal assembly,Standard,16090,15436
+2027-02-01,SUP-06,Fjord Power,EC-1011,IGBT module,High,8823,7663
+2027-02-01,SUP-06,Fjord Power,EC-1012,DC link capacitor,High,7023,6854
+2027-02-08,SUP-01,Aster Components,EC-1001,Power MOSFET,High,13855,11527
+2027-02-08,SUP-01,Aster Components,EC-1002,Gate driver IC,High,9288,9818
+2027-02-08,SUP-02,Boreal Circuits,EC-1003,Microcontroller,High,10378,9103
+2027-02-08,SUP-02,Boreal Circuits,EC-1004,Voltage regulator,Standard,8072,9232
+2027-02-08,SUP-03,Cedar Passives,EC-1005,Ceramic capacitor,Standard,31754,34167
+2027-02-08,SUP-03,Cedar Passives,EC-1006,Power inductor,High,9738,10027
+2027-02-08,SUP-04,Dune Sensors,EC-1007,Current sensor,High,12085,9652
+2027-02-08,SUP-04,Dune Sensors,EC-1008,Temperature sensor,Standard,6449,6994
+2027-02-08,SUP-05,Ember Interconnect,EC-1009,Board connector,Standard,17211,18485
+2027-02-08,SUP-05,Ember Interconnect,EC-1010,Terminal assembly,Standard,15503,14763
+2027-02-08,SUP-06,Fjord Power,EC-1011,IGBT module,High,8723,7623
+2027-02-08,SUP-06,Fjord Power,EC-1012,DC link capacitor,High,6657,7156
+2027-02-15,SUP-01,Aster Components,EC-1001,Power MOSFET,High,12431,11301
+2027-02-15,SUP-01,Aster Components,EC-1002,Gate driver IC,High,8400,9935
+2027-02-15,SUP-02,Boreal Circuits,EC-1003,Microcontroller,High,9726,9096
+2027-02-15,SUP-02,Boreal Circuits,EC-1004,Voltage regulator,Standard,8045,9081
+2027-02-15,SUP-03,Cedar Passives,EC-1005,Ceramic capacitor,Standard,28267,33535
+2027-02-15,SUP-03,Cedar Passives,EC-1006,Power inductor,High,8840,10130
+2027-02-15,SUP-04,Dune Sensors,EC-1007,Current sensor,High,10672,9450
+2027-02-15,SUP-04,Dune Sensors,EC-1008,Temperature sensor,Standard,6015,6882
+2027-02-15,SUP-05,Ember Interconnect,EC-1009,Board connector,Standard,15866,18343
+2027-02-15,SUP-05,Ember Interconnect,EC-1010,Terminal assembly,Standard,13689,15467
+2027-02-15,SUP-06,Fjord Power,EC-1011,IGBT module,High,8288,7404
+2027-02-15,SUP-06,Fjord Power,EC-1012,DC link capacitor,High,6123,7071
+2027-02-22,SUP-01,Aster Components,EC-1001,Power MOSFET,High,13952,11246
+2027-02-22,SUP-01,Aster Components,EC-1002,Gate driver IC,High,9892,9842
+2027-02-22,SUP-02,Boreal Circuits,EC-1003,Microcontroller,High,11349,9357
+2027-02-22,SUP-02,Boreal Circuits,EC-1004,Voltage regulator,Standard,9050,8833
+2027-02-22,SUP-03,Cedar Passives,EC-1005,Ceramic capacitor,Standard,31382,33361
+2027-02-22,SUP-03,Cedar Passives,EC-1006,Power inductor,High,10342,10280
+2027-02-22,SUP-04,Dune Sensors,EC-1007,Current sensor,High,12568,9498
+2027-02-22,SUP-04,Dune Sensors,EC-1008,Temperature sensor,Standard,7290,6831
+2027-02-22,SUP-05,Ember Interconnect,EC-1009,Board connector,Standard,18609,18025
+2027-02-22,SUP-05,Ember Interconnect,EC-1010,Terminal assembly,Standard,16434,14872
+2027-02-22,SUP-06,Fjord Power,EC-1011,IGBT module,High,8968,7577
+2027-02-22,SUP-06,Fjord Power,EC-1012,DC link capacitor,High,7094,6907
+2027-03-01,SUP-01,Aster Components,EC-1001,Power MOSFET,High,14339,11792
+2027-03-01,SUP-01,Aster Components,EC-1002,Gate driver IC,High,9751,10012
+2027-03-01,SUP-02,Boreal Circuits,EC-1003,Microcontroller,High,11703,8952
+2027-03-01,SUP-02,Boreal Circuits,EC-1004,Voltage regulator,Standard,9414,9181
+2027-03-01,SUP-03,Cedar Passives,EC-1005,Ceramic capacitor,Standard,34479,34357
+2027-03-01,SUP-03,Cedar Passives,EC-1006,Power inductor,High,10961,10094
+2027-03-01,SUP-04,Dune Sensors,EC-1007,Current sensor,High,12633,7760
+2027-03-01,SUP-04,Dune Sensors,EC-1008,Temperature sensor,Standard,7135,5724
+2027-03-01,SUP-05,Ember Interconnect,EC-1009,Board connector,Standard,19034,18730
+2027-03-01,SUP-05,Ember Interconnect,EC-1010,Terminal assembly,Standard,16061,15357
+2027-03-01,SUP-06,Fjord Power,EC-1011,IGBT module,High,9390,7565
+2027-03-01,SUP-06,Fjord Power,EC-1012,DC link capacitor,High,7584,7208
+2027-03-08,SUP-01,Aster Components,EC-1001,Power MOSFET,High,13631,11651
+2027-03-08,SUP-01,Aster Components,EC-1002,Gate driver IC,High,8834,9680
+2027-03-08,SUP-02,Boreal Circuits,EC-1003,Microcontroller,High,11215,9244
+2027-03-08,SUP-02,Boreal Circuits,EC-1004,Voltage regulator,Standard,8423,9134
+2027-03-08,SUP-03,Cedar Passives,EC-1005,Ceramic capacitor,Standard,29728,33669
+2027-03-08,SUP-03,Cedar Passives,EC-1006,Power inductor,High,9892,10518
+2027-03-08,SUP-04,Dune Sensors,EC-1007,Current sensor,High,11409,9660
+2027-03-08,SUP-04,Dune Sensors,EC-1008,Temperature sensor,Standard,6446,6868
+2027-03-08,SUP-05,Ember Interconnect,EC-1009,Board connector,Standard,17961,18391
+2027-03-08,SUP-05,Ember Interconnect,EC-1010,Terminal assembly,Standard,14858,14756
+2027-03-08,SUP-06,Fjord Power,EC-1011,IGBT module,High,9013,7484
+2027-03-08,SUP-06,Fjord Power,EC-1012,DC link capacitor,High,6836,7050
+2027-03-15,SUP-01,Aster Components,EC-1001,Power MOSFET,High,12662,11558
+2027-03-15,SUP-01,Aster Components,EC-1002,Gate driver IC,High,8548,10056
+2027-03-15,SUP-02,Boreal Circuits,EC-1003,Microcontroller,High,9912,9319
+2027-03-15,SUP-02,Boreal Circuits,EC-1004,Voltage regulator,Standard,7719,8944
+2027-03-15,SUP-03,Cedar Passives,EC-1005,Ceramic capacitor,Standard,29342,33098
+2027-03-15,SUP-03,Cedar Passives,EC-1006,Power inductor,High,9151,10456
+2027-03-15,SUP-04,Dune Sensors,EC-1007,Current sensor,High,10639,9376
+2027-03-15,SUP-04,Dune Sensors,EC-1008,Temperature sensor,Standard,6514,7208
+2027-03-15,SUP-05,Ember Interconnect,EC-1009,Board connector,Standard,16169,17887
+2027-03-15,SUP-05,Ember Interconnect,EC-1010,Terminal assembly,Standard,13988,15493
+2027-03-15,SUP-06,Fjord Power,EC-1011,IGBT module,High,8458,7773
+2027-03-15,SUP-06,Fjord Power,EC-1012,DC link capacitor,High,6305,6856
+2027-03-22,SUP-01,Aster Components,EC-1001,Power MOSFET,High,11873,11640
+2027-03-22,SUP-01,Aster Components,EC-1002,Gate driver IC,High,7811,10086
+2027-03-22,SUP-02,Boreal Circuits,EC-1003,Microcontroller,High,9325,8928
+2027-03-22,SUP-02,Boreal Circuits,EC-1004,Voltage regulator,Standard,7335,8892
+2027-03-22,SUP-03,Cedar Passives,EC-1005,Ceramic capacitor,Standard,26607,34382
+2027-03-22,SUP-03,Cedar Passives,EC-1006,Power inductor,High,8181,10062
+2027-03-22,SUP-04,Dune Sensors,EC-1007,Current sensor,High,9682,9430
+2027-03-22,SUP-04,Dune Sensors,EC-1008,Temperature sensor,Standard,5580,7044
+2027-03-22,SUP-05,Ember Interconnect,EC-1009,Board connector,Standard,15454,17876
+2027-03-22,SUP-05,Ember Interconnect,EC-1010,Terminal assembly,Standard,13075,14886
+2027-03-22,SUP-06,Fjord Power,EC-1011,IGBT module,High,7441,7785
+2027-03-22,SUP-06,Fjord Power,EC-1012,DC link capacitor,High,5942,6829
