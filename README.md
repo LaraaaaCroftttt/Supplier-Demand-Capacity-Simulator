@@ -2,6 +2,34 @@
 
 An interactive Python and Streamlit portfolio project for demand and capacity planning in a fictional automotive electronics supply chain. The simulator evaluates 144 supplier-part-week records across six suppliers, twelve components and twelve planning weeks in Q1 2027.
 
+## Application Dashboard
+
+### Baseline Scenario
+
+![Baseline Dashboard](Dashboard.png)
+
+### Capacity Improvement Scenario (+15%)
+
+![Capacity Improvement](Capacity-Improvement.png)
+
+### Combined Scenario (+20% Demand, +15% Capacity)
+
+![Combined Scenario](Combined-Scenario.png)
+
+### Component-Level Risk Analysis
+
+![Risk Analysis](Risk-Analysis.png)
+
+## Key Business Findings
+
+- The baseline scenario identifies an outstanding backlog of 67,153 units.
+- A 15% capacity increase reduces the simulated closing backlog by 83.5%, to 11,068 units.
+- On-time fill improves from 79.7% to 94.6% under the capacity improvement scenario.
+- A combined scenario of 20% demand growth and 15% capacity improvement results in a closing backlog of 108,204 units.
+- Supplier and component-level analysis supports the identification of capacity bottlenecks and prioritization of supplier reviews.
+
+All findings are based on simulated data for a fictional automotive electronics supply chain.
+
 ## Features
 
 - Supplier and part filtering
